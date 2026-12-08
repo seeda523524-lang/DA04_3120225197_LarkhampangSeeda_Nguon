@@ -1,0 +1,257 @@
+{
+  "metadata": {
+    "title": "Phan tich lai du lieu khi hau mo NASA POWER tai Da Nang (2001-2025) theo nguyen tac FAIR va kha nang tai lap",
+    "project_code": "Du an 4",
+    "major": "Cong nghe thong tin",
+    "author": "LARKHAMPANG Seeda",
+    "mssv": "3120225197",
+    "class": "25cntt2",
+    "advisor": "PGS.TS. Tran Van Hung",
+    "institution": "Truong Dai hoc Su pham, Dai hoc Da Nang",
+    "faculty": "Khoa Tin hoc",
+    "sample_size_days": 9131,
+    "years_count": 25,
+    "hot_days_total": 141
+  },
+  "descriptive_statistics": {
+    "T2M": {
+      "mean": 25.39,
+      "std": 3.03,
+      "median": 26.03,
+      "iqr": 4.79,
+      "min": 14.78,
+      "max": 31.46,
+      "skewness": -0.55
+    },
+    "T2M_MAX": {
+      "mean": 28.68,
+      "std": 3.6,
+      "median": 29.01,
+      "iqr": 5.42,
+      "min": 15.48,
+      "max": 38.68,
+      "skewness": -0.35
+    },
+    "T2M_MIN": {
+      "mean": 23.14,
+      "std": 2.83,
+      "median": 23.89,
+      "iqr": 4.59,
+      "min": 13.13,
+      "max": 27.85,
+      "skewness": -0.65
+    },
+    "PRECTOTCORR": {
+      "mean": 6.74,
+      "std": 18.5,
+      "median": 1.01,
+      "iqr": 4.97,
+      "min": 0.0,
+      "max": 386.08,
+      "skewness": 7.26
+    },
+    "RH2M": {
+      "mean": 83.74,
+      "std": 5.2,
+      "median": 84.31,
+      "iqr": 7.39,
+      "min": 62.12,
+      "max": 96.18,
+      "skewness": -0.45
+    },
+    "ALLSKY_SFC_SW_DWN": {
+      "mean": 4.8,
+      "std": 1.84,
+      "median": 5.17,
+      "iqr": 2.96,
+      "min": 0.33,
+      "max": 7.67,
+      "skewness": -0.51
+    },
+    "WS2M": {
+      "mean": 1.95,
+      "std": 0.76,
+      "median": 1.79,
+      "iqr": 0.94,
+      "min": 0.57,
+      "max": 10.16,
+      "skewness": 1.38
+    },
+    "PRECTOTCORR_extra": {
+      "annual_mean_sum": 2460.25,
+      "annual_max_sum": 3990.96,
+      "extreme_single_day_max": 386.08,
+      "extreme_days_count": 753,
+      "extreme_threshold_mm": 20.0,
+      "extreme_pct_in_wet_season": 80.6,
+      "top3_rain_days": [
+        {
+          "DATE": "2025-06-12",
+          "PRECTOTCORR": 386.08,
+          "SEASON": "MuaKho"
+        },
+        {
+          "DATE": "2022-10-14",
+          "PRECTOTCORR": 369.44,
+          "SEASON": "MuaMua"
+        },
+        {
+          "DATE": "2021-09-11",
+          "PRECTOTCORR": 298.05,
+          "SEASON": "MuaMua"
+        }
+      ],
+      "sensitivity_mean_all": 6.74,
+      "sensitivity_mean_trimmed": 2.7,
+      "sensitivity_median_all": 1.01,
+      "sensitivity_median_trimmed": 0.76
+    }
+  },
+  "rq1_trend_analysis": {
+    "mann_kendall_T2M": {
+      "tau": 0.193,
+      "z_score": 1.33,
+      "p_value": 0.1831,
+      "significant": false
+    },
+    "theil_sen_T2M": {
+      "slope_degC_per_year": 0.015,
+      "slope_degC_per_decade": 0.15,
+      "ci95_low_degC_per_decade": -0.057,
+      "ci95_high_degC_per_decade": 0.355
+    },
+    "hot_days_trend": {
+      "tau": 0.013,
+      "p_value": 0.9432,
+      "slope_days_per_decade": 0.0
+    },
+    "decadal_comparison_2001_2012_vs_2013_2025": {
+      "n_decade1": 4383,
+      "n_decade2": 4748,
+      "mean_decade1": 25.24,
+      "std_decade1": 2.94,
+      "mean_decade2": 25.54,
+      "std_decade2": 3.09,
+      "diff_mean": 0.302,
+      "ci95_diff_mean": [
+        0.178,
+        0.425
+      ],
+      "welch_t_stat": 4.77,
+      "welch_p_val": 1.8409788463229431e-06,
+      "cohens_d": 0.1,
+      "mwu_stat": 11157464.0,
+      "mwu_p_val": 2.267205879124545e-09,
+      "rank_biserial_r": -0.072
+    }
+  },
+  "rq2_seasonal_differentiation": {
+    "dry_season_months_1_to_8": {
+      "n_days": 6081,
+      "T2M_mean": 25.69,
+      "T2M_std": 3.25,
+      "RAD_mean": 5.28,
+      "RAD_std": 1.74,
+      "RAIN_median": 0.49,
+      "RAIN_mean": 2.78
+    },
+    "wet_season_months_9_to_12": {
+      "n_days": 3050,
+      "T2M_mean": 24.79,
+      "T2M_std": 2.4,
+      "RAD_mean": 3.84,
+      "RAD_std": 1.66,
+      "RAIN_median": 4.61,
+      "RAIN_mean": 14.63
+    },
+    "rainfall_comparison": {
+      "mwu_statistic": 13872544.5,
+      "mwu_p_value": 0.0,
+      "cliffs_delta": 0.508,
+      "median_difference_mm": 4.12,
+      "median_ratio_wet_over_dry": 9.4
+    },
+    "temperature_comparison": {
+      "diff_mean_dry_minus_wet": 0.9,
+      "welch_t_stat": 14.92,
+      "welch_p_value": 1.1036085374227631e-49,
+      "cohens_d": 0.3
+    },
+    "radiation_comparison": {
+      "diff_mean_dry_minus_wet": 1.44,
+      "welch_t_stat": 38.36,
+      "welch_p_value": 8.359305231399387e-290,
+      "cohens_d": 0.838
+    }
+  },
+  "rq3_multivariate_and_regression": {
+    "ols_regression_predicting_T2M": {
+      "r2": 0.562,
+      "rmse": 2.0,
+      "coefficients": {
+        "ALLSKY_SFC_SW_DWN": 0.6602,
+        "RH2M": -0.1602,
+        "WS2M": -1.2842,
+        "PRECTOTCORR": 0.0605
+      },
+      "intercept": 37.7351,
+      "vif": {
+        "ALLSKY_SFC_SW_DWN": 1.88,
+        "RH2M": 1.56,
+        "WS2M": 1.76,
+        "PRECTOTCORR": 1.28
+      }
+    },
+    "spearman_correlations_with_T2M": {
+      "ALLSKY_SFC_SW_DWN": 0.648,
+      "RH2M": -0.617,
+      "WS2M": -0.627,
+      "PRECTOTCORR": -0.009
+    },
+    "fdr_max_adjusted_p_excluding_rain_t2m": 0.4015
+  },
+  "assumptions_summary": {
+    "normality": {
+      "T2M": {
+        "shapiro_p": 4.53825238411024e-33,
+        "dagostino_p": 8.943029170159811e-150,
+        "is_normal_alpha_05": false
+      },
+      "T2M_MAX": {
+        "shapiro_p": 1.1389238936947665e-20,
+        "dagostino_p": 4.557394677670838e-68,
+        "is_normal_alpha_05": false
+      },
+      "T2M_MIN": {
+        "shapiro_p": 6.647983968902917e-39,
+        "dagostino_p": 8.072917437275365e-190,
+        "is_normal_alpha_05": false
+      },
+      "PRECTOTCORR": {
+        "shapiro_p": 5.619883634894967e-80,
+        "dagostino_p": 0.0,
+        "is_normal_alpha_05": false
+      },
+      "RH2M": {
+        "shapiro_p": 1.627232225393526e-20,
+        "dagostino_p": 1.447524801859318e-63,
+        "is_normal_alpha_05": false
+      },
+      "ALLSKY_SFC_SW_DWN": {
+        "shapiro_p": 3.4218258027964824e-37,
+        "dagostino_p": 5.351941506881669e-298,
+        "is_normal_alpha_05": false
+      },
+      "WS2M": {
+        "shapiro_p": 8.184405728545178e-41,
+        "dagostino_p": 0.0,
+        "is_normal_alpha_05": false
+      }
+    },
+    "lag1_autocorrelation_daily_T2M": 0.968,
+    "levene_season_stat_T2M": 305.71,
+    "levene_season_p_T2M": 2.331206111197285e-67,
+    "levene_decade_stat_T2M": 10.61,
+    "levene_decade_p_T2M": 0.0011290808018557083
+  }
+}

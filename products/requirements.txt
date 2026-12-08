@@ -1,0 +1,12 @@
+# Danh sach cac goi thu vien Python phuc vu tai lap nghien cuu
+# Tac gia: LARKHAMPANG SEEDA (MSSV: 3120225197) - Lop 25cntt2
+# Truong Dai hoc Su pham, Dai hoc Da Nang
+numpy>=1.24.0
+pandas>=2.0.0
+scipy>=1.10.0
+scikit-learn>=1.2.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+openpyxl>=3.1.0
+python-docx>=0.8.11
+reportlab>=3.6.0

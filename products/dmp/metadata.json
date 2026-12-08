@@ -1,0 +1,70 @@
+{
+  "@context": "https://schema.org/",
+  "@type": "Dataset",
+  "name": "Tập dữ liệu khí tượng bề mặt tái lập 25 năm tại thành phố Đà Nẵng (2001–2025) từ NASA POWER",
+  "description": "Tập dữ liệu khí hậu chuỗi thời gian 25 năm (9.131 ngày liên tục) tại thành phố Đà Nẵng (16.0544°N, 108.2022°E) bao gồm 7 tham số khí quyển chính: Nhiệt độ trung bình (T2M), Nhiệt độ tối đa (T2M_MAX), Nhiệt độ tối thiểu (T2M_MIN), Lượng mưa hiệu chỉnh (PRECTOTCORR), Độ ẩm tương đối (RH2M), Bức xạ mặt trời sóng ngắn (ALLSKY_SFC_SW_DWN) và Tốc độ gió (WS2M). Dữ liệu được trích xuất từ NASA POWER API v2.0, tiền xử lý và kiểm định theo tiêu chuẩn FAIR phục vụ nghiên cứu khoa học mở.",
+  "keywords": [
+    "NASA POWER",
+    "Khí hậu Đà Nẵng",
+    "Nguyên tắc FAIR",
+    "Khoa học tái lập",
+    "Biến đổi khí hậu",
+    "Việt Nam",
+    "IMRAD"
+  ],
+  "creator": {
+    "@type": "Person",
+    "name": "LARKHAMPANG Seeda",
+    "identifier": "MSSV: 3120225197",
+    "affiliation": {
+      "@type": "Organization",
+      "name": "Trường Đại học Sư phạm, Đại học Đà Nẵng",
+      "department": "Khoa Tin học, Lớp 25cntt2"
+    }
+  },
+  "contributor": {
+    "@type": "Person",
+    "name": "PGS.TS. Trần Văn Hưng",
+    "roleName": "Giảng viên hướng dẫn môn Phương pháp NCKH trong KHTN (Dự án 4 - Ngành Công nghệ thông tin)"
+  },
+  "temporalCoverage": "2001-01-01/2025-12-31",
+  "spatialCoverage": {
+    "@type": "Place",
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 16.0544,
+      "longitude": 108.2022,
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Thành phố Đà Nẵng",
+        "addressCountry": "VN"
+      }
+    }
+  },
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "data/processed/danang_climate_clean_daily.csv"
+    },
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "application/json",
+      "contentUrl": "data/raw/nasa_power_danang_2001_2025_raw.json"
+    }
+  ],
+  "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "isAccessibleForFree": true,
+  "variableMeasured": [
+    "T2M",
+    "T2M_MAX",
+    "T2M_MIN",
+    "PRECTOTCORR",
+    "RH2M",
+    "ALLSKY_SFC_SW_DWN",
+    "WS2M"
+  ],
+  "version": "1.1.0",
+  "datePublished": "2026-12-08",
+  "measurementTechnique": "Đồng hóa tái phân tích vệ tinh khí tượng MERRA-2 và bức xạ CERES của NASA Goddard Space Flight Center"
+}

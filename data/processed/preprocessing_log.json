@@ -1,0 +1,27 @@
+{
+  "dataset_name": "NASA POWER Da Nang Meteorology (2001-2025)",
+  "coordinates": {
+    "latitude": 16.0544,
+    "longitude": 108.2022
+  },
+  "temporal_range": [
+    "2001-01-01",
+    "2025-12-31"
+  ],
+  "total_days": 9131,
+  "missing_values_imputed": {
+    "T2M": 0,
+    "T2M_MAX": 0,
+    "T2M_MIN": 0,
+    "PRECTOTCORR": 0,
+    "RH2M": 0,
+    "ALLSKY_SFC_SW_DWN": 0,
+    "WS2M": 0
+  },
+  "extreme_precipitation_outliers_count": 753,
+  "extreme_precipitation_threshold_mm": 20.0,
+  "max_recorded_rainfall_day": {
+    "date": "2025-06-12",
+    "rainfall_mm": 386.08
+  }
+}

@@ -1,0 +1,13 @@
+Tên cột (Column),Tên biến tiếng Việt,Mô tả khoa học và Định nghĩa,Đơn vị đo lường (SI),Khoảng giá trị hợp lệ,Quy ước mã thiếu (Missing Code)
+DATE,Ngày quan trắc,Ngày quan trắc theo định dạng YYYY-MM-DD (hoặc YYYYMMDD),Chuẩn ISO 8601,2001-01-01 đến 2025-12-31,Không cho phép khuyết
+T2M,Nhiệt độ trung bình tại 2m,Nhiệt độ không khí trung bình ngày ở độ cao 2m so với mặt đất,°C (Độ Celsius),-50.0 đến +60.0,-999.0
+T2M_MAX,Nhiệt độ tối đa tại 2m,Nhiệt độ không khí cao nhất ghi nhận trong ngày tại 2m,°C (Độ Celsius),-50.0 đến +60.0,-999.0
+T2M_MIN,Nhiệt độ tối thiểu tại 2m,Nhiệt độ không khí thấp nhất ghi nhận trong ngày tại 2m,°C (Độ Celsius),-50.0 đến +60.0,-999.0
+PRECTOTCORR,Lượng mưa hiệu chỉnh,Tổng lượng mưa hiệu chỉnh tích lũy trong ngày tại mặt đất,mm/ngày (Lít/m²),0.0 đến 2000.0,-999.0
+RH2M,Độ ẩm tương đối tại 2m,Tỷ lệ phần trăm độ ẩm tương đối của không khí ở độ cao 2m,%,0.0% đến 100.0%,-999.0
+ALLSKY_SFC_SW_DWN,Bức xạ mặt trời sóng ngắn,Tổng năng lượng bức xạ mặt trời chiếu xuống mặt đất trong điều kiện trời mây tự nhiên,MJ/m²/ngày (hoặc kWh/m²/ngày),0.0 đến 40.0,-999.0
+WS2M,Tốc độ gió tại 2m,Tốc độ gió trung bình trong ngày ở độ cao 2m so với mặt đất,m/s,0.0 đến 100.0,-999.0
+DECADE,Thập kỷ quan sát,Phân loại hai giai đoạn thời gian 2001-2012 và 2013-2025,Chuỗi văn bản,"2001-2012, 2013-2025",Không có
+SEASON,Mùa khí hậu,Mùa khô (Tháng 1-8) và Mùa mưa bão (Tháng 9-12) tại Đà Nẵng,Chuỗi văn bản,"MuaKho, MuaMua",Không có
+HOT_DAY,Ngày nắng nóng,Chỉ dấu ngày nắng nóng (1 nếu T2M_MAX >= 35.0°C; 0 nếu ngược lại),Nhị phân (0 hoặc 1),0 hoặc 1,Không có
+TEMP_RANGE,Biên độ nhiệt ngày,Hiệu số giữa nhiệt độ tối đa và tối thiểu trong ngày (T2M_MAX - T2M_MIN),°C (Độ Celsius),0.0 đến 30.0,-999.0
